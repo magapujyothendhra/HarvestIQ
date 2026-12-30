@@ -58,3 +58,29 @@ The client confirmed that the Excel format, last-working-day cut-off, 6 person-d
 - Test using a staff-level account to verify that trader-specific balances cannot be viewed or downloaded.
 
 **Clarification:** The client explicitly prohibited showing which trader owes what on the staff-facing dashboard. Restricting the Excel statement to authorised partners/management is the access-control approach recorded for implementation; confirm the final recipient list with the client.
+
+
+## Confirmed Dashboard Role-Based Visibility – Snehal's Clarification
+
+**Confirmed by:** Snehal Kulkarni, Partner, Panchganga Gul Adat  
+**Confirmation date:** 30 December 2026, 6:35 pm  
+**Status:** CONFIRMED – AGREED REQUIREMENT
+
+### Access rules
+
+- **Staff:** May see the overall dashboard only. Staff must not see trader names, trader-wise outstanding balances, or which trader owes what.
+- **Partners and authorised management:** May access the partners-only view containing trader names and the amount each trader owes.
+- This restriction applies consistently to dashboard filters, drill-downs, detail pages, downloads, and exports. Staff must not be able to reveal trader-level information through any of these routes.
+- The partners-only view must be access-controlled and must not be exposed to staff accounts.
+
+### Required testing
+
+Include role-based access testing in the project test plan:
+
+1. **Staff account:** Verify that the overall dashboard is visible, but trader names, individual dues, and trader-level balances are not visible or retrievable through filters, drill-downs, URLs, downloads, exports, or underlying data endpoints.
+2. **Partner account:** Verify that the partners-only view displays trader names and their corresponding outstanding amounts as authorised.
+3. **Management account:** Verify that authorised management can access the same permitted trader-level information.
+4. **Access denial:** Verify that staff cannot open or obtain the partners-only view by directly navigating to its URL or calling its data endpoints.
+5. **Export checks:** Verify that staff exports contain only permitted overall dashboard information and never include trader-level names or dues.
+
+**Acceptance condition:** The release is not considered to have satisfied this requirement until the staff and partners/management role tests above have been completed and recorded. The partners-only view and its access controls must be included in testing.
