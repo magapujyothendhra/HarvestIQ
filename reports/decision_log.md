@@ -84,3 +84,28 @@ Include role-based access testing in the project test plan:
 5. **Export checks:** Verify that staff exports contain only permitted overall dashboard information and never include trader-level names or dues.
 
 **Acceptance condition:** The release is not considered to have satisfied this requirement until the staff and partners/management role tests above have been completed and recorded. The partners-only view and its access controls must be included in testing.
+
+## Day 11 – Dashboard Visibility and Partners-Only View Reaffirmed
+
+**Confirmed by:** Snehal Kulkarni, Partner, Panchganga Gul Adat  
+**Project day:** Day 11  
+**Confirmation date:** 30 December 2026  
+**Status:** AGREED – CONFIRMED BY CLIENT
+
+Snehal reaffirmed that the agreed dashboard access position stands:
+
+- **Staff** may see only the overall dashboard. Staff must not see trader names, trader-wise outstanding balances, or which trader owes what.
+- **Partners and authorised management** may access the partners-only view showing trader names and the corresponding amounts owed.
+- The partners-only restriction applies to filters, drill-downs, detail views, direct URLs, downloads, exports, and underlying data endpoints.
+- The partners-only view must remain in the project testing plan.
+
+### Day 11 testing requirement
+
+1. Test with a staff account and verify that only the overall dashboard is visible and that trader-level information cannot be viewed or retrieved through any dashboard route or data endpoint.
+2. Test with a partner account and verify access to the partners-only view and trader-level outstanding amounts.
+3. Test with an authorised management account and verify the same permitted access.
+4. Attempt direct access to the partners-only URL and data endpoints using a staff account; access must be denied.
+5. Verify staff downloads and exports contain no trader names or trader-level dues.
+
+**Acceptance condition:** Record the staff and partner/management role-based test results before treating this requirement as satisfied. This Day 11 entry confirms the existing agreed requirement; it does not introduce a new scope change.
+
