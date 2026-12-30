@@ -46,3 +46,15 @@ The client confirmed that the Excel format, last-working-day cut-off, 6 person-d
 - Dashboard summaries for staff must not reveal trader-level amounts indirectly through drill-downs, exports, filters, or detail views.
 
 **Implementation note:** Apply role-based access controls and verify that staff users cannot retrieve trader-wise outstanding information through the dashboard interface or its underlying data endpoints. This requirement does not cancel the approved monthly Excel statement; it restricts who can see trader-specific financial details.
+
+
+### Trader Statement Access Control – Implementation
+
+- Individual trader outstanding balances and dues must not be visible to staff.
+- Keep the monthly trader Excel statement separate from the staff-facing dashboard.
+- Restrict access to the statement workbook and trader-level financial details to authorised partners/management only.
+- Do not expose trader-level balances through staff dashboard downloads, exports, filters, drill-downs, or underlying data endpoints.
+- Confirm the authorised recipients and access permissions before distributing each monthly workbook.
+- Test using a staff-level account to verify that trader-specific balances cannot be viewed or downloaded.
+
+**Clarification:** The client explicitly prohibited showing which trader owes what on the staff-facing dashboard. Restricting the Excel statement to authorised partners/management is the access-control approach recorded for implementation; confirm the final recipient list with the client.
