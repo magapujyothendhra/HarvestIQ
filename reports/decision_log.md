@@ -34,3 +34,15 @@
 ### Final Decision
 
 The client confirmed that the Excel format, last-working-day cut-off, 6 person-day estimate, and priority of market comparison and patti matching stand as approved and recorded. The approval is closed and does not need to be reopened.
+
+## Dashboard Data Visibility – Client Requirement
+
+**Status: CLIENT REQUIREMENT – RECORDED 30 December 2026**
+
+- The staff-facing dashboard must not display which trader owes what.
+- Do not show trader-wise outstanding balances, debt amounts, or trader-specific dues on the staff dashboard.
+- Staff may access the dashboard, so trader-specific financial liability information must be excluded from the staff view.
+- Any trader-wise outstanding information needed for the approved monthly statement must be kept outside the staff-facing dashboard and access-restricted to authorised management/partner users.
+- Dashboard summaries for staff must not reveal trader-level amounts indirectly through drill-downs, exports, filters, or detail views.
+
+**Implementation note:** Apply role-based access controls and verify that staff users cannot retrieve trader-wise outstanding information through the dashboard interface or its underlying data endpoints. This requirement does not cancel the approved monthly Excel statement; it restricts who can see trader-specific financial details.
